@@ -1,6 +1,6 @@
 {
     "releaseDate":  "2026-11-30",
-    "releaseNotes":  "Puantaj: yasal calisma suresi kurallari (gunluk 11 saat, haftalik 45 saat fazla calisma, gece calismasi), yillik izin bakiyesi (hak-kullanilan-kalan, elle devir girisi), izin turleri ayrildi (ucretsiz/mazeret/evlenme/olum/babalik), SGK eksik gun duzeltildi. Personele sicil no, ise giris tarihi ve saha ekip no. Fabrika ve saha icin ayri calisma saati tanimi. Cizelgede tum sutunlar ekrana sigiyor, imlec cizgisi, mesai alt satirda.",
-    "version":  "1.2.32",
-    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.32/eyta-v1.2.32.zip"
+    "releaseNotes":  "Calisma Saatleri ekrani gun gun tablo oldu: her gun icin calisiliyor mu, kacta kaca ve o gunun molalari ayri ayri. Cumartesi yarim gun ve farkli mola tanimlanabiliyor. Fabrika ve saha ekibi icin calisilan gunler de ayri. Ortak mola dagitimi elle yapilan gun istisnasini ezmiyor, soruyor. Saat kutusuna yazarken cikan hata penceresi giderildi. \u0027Aralikla Izin\u0027 dugmesi \u0027Cok Gunluk Izin Gir\u0027 oldu.",
+    "version":  "1.2.33",
+    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.33/eyta-v1.2.33.zip"
 }
