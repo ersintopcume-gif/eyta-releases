@@ -1,6 +1,6 @@
 {
     "releaseDate":  "2026-11-30",
-    "releaseNotes":  "Calisma Saatleri ekrani gun gun tablo oldu: her gun icin calisiliyor mu, kacta kaca ve o gunun molalari ayri ayri. Cumartesi yarim gun ve farkli mola tanimlanabiliyor. Fabrika ve saha ekibi icin calisilan gunler de ayri. Ortak mola dagitimi elle yapilan gun istisnasini ezmiyor, soruyor. Saat kutusuna yazarken cikan hata penceresi giderildi. \u0027Aralikla Izin\u0027 dugmesi \u0027Cok Gunluk Izin Gir\u0027 oldu.",
-    "version":  "1.2.33",
-    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.33/eyta-v1.2.33.zip"
+    "releaseNotes":  "Bordro Ozeti ekrani geldi (Puantaj altinda): kisi basina normal/fazla/gece saat, tatilde calisma, izin, SGK eksik gun ve zamli tutar; CSV aktarimi var. Ay onayi artik cizelgede ve ciktida gorunuyor. Cikti ve CSV eksik sutunlari aldi (ucretsiz, fazla calisma, izin bakiyesi, tatil calismasi, SGK eksik). Yillik 270 saat fazla calisma ve mazeret izni gun haklari denetleniyor. Mobil tur listesine ucretsiz/mazeret izinleri eklendi. Menude olup yetki ekraninda gorunmeyen alti ekran duzeltildi.",
+    "version":  "1.2.34",
+    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.34/eyta-v1.2.34.zip"
 }
