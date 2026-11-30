@@ -1,6 +1,6 @@
 {
-    "releaseDate":  "2026-11-26",
-    "releaseNotes":  "Stok kartina PARTILER sekmesi eklendi. Istasyon kuyrugu basarisiz islemi tamamlandi diye gosteriyordu. Siparise tahsis rezervi partiyi tasimiyordu.",
-    "version":  "1.2.31",
-    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.31/eyta-v1.2.31.zip"
+    "releaseDate":  "2026-11-30",
+    "releaseNotes":  "Puantaj: yasal calisma suresi kurallari (gunluk 11 saat, haftalik 45 saat fazla calisma, gece calismasi), yillik izin bakiyesi (hak-kullanilan-kalan, elle devir girisi), izin turleri ayrildi (ucretsiz/mazeret/evlenme/olum/babalik), SGK eksik gun duzeltildi. Personele sicil no, ise giris tarihi ve saha ekip no. Fabrika ve saha icin ayri calisma saati tanimi. Cizelgede tum sutunlar ekrana sigiyor, imlec cizgisi, mesai alt satirda.",
+    "version":  "1.2.32",
+    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.32/eyta-v1.2.32.zip"
 }
