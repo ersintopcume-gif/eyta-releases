@@ -1,6 +1,6 @@
 {
-    "releaseDate":  "2026-11-30",
-    "releaseNotes":  "Bordro Ozeti ekrani geldi (Puantaj altinda): kisi basina normal/fazla/gece saat, tatilde calisma, izin, SGK eksik gun ve zamli tutar; CSV aktarimi var. Ay onayi artik cizelgede ve ciktida gorunuyor. Cikti ve CSV eksik sutunlari aldi (ucretsiz, fazla calisma, izin bakiyesi, tatil calismasi, SGK eksik). Yillik 270 saat fazla calisma ve mazeret izni gun haklari denetleniyor. Mobil tur listesine ucretsiz/mazeret izinleri eklendi. Menude olup yetki ekraninda gorunmeyen alti ekran duzeltildi.",
-    "version":  "1.2.34",
-    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.34/eyta-v1.2.34.zip"
+    "releaseDate":  "2026-12-01",
+    "releaseNotes":  "Izin turleri elle eklenebiliyor (Puantaj \u003e Izin Turleri); evlenme/olum/babalik gun haklari ekranda. Bordro ozeti saatleri dogru. Yasal sinir uyarilari artik gorunuyor.",
+    "version":  "1.2.35",
+    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.35/eyta-v1.2.35.zip"
 }
