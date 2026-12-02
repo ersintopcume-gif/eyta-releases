@@ -1,6 +1,6 @@
 {
-    "releaseDate":  "2026-12-01",
-    "releaseNotes":  "Sema nobetcisi: eksik tablo/kolon artik acilista ADIYLA soyleniyor, sessizce bozulmuyor. Personel uygulamasi da sema uyarisi gosteriyor. Her acilista sicak tabloyu yeniden yazan iki ifade kaldirildi (acilis hizlanir). Baglanti havuzu sabitlendi. Ic yapi: veri katmani 81 dosyaya bolundu, modul siniri ilan edilip sinamayla kilitlendi.",
-    "version":  "1.2.36",
-    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.36/eyta-v1.2.36.zip"
+    "releaseDate":  "2026-12-02",
+    "releaseNotes":  "Puantaj renkleri ve gun toplami, depo yolu, asamalar arasi sevk miktari, miktar bicimi",
+    "version":  "1.2.37",
+    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.37/eyta-v1.2.37.zip"
 }
