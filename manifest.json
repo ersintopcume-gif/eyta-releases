@@ -1,6 +1,6 @@
 {
     "releaseDate":  "2026-12-02",
-    "releaseNotes":  "Puantaj renkleri ve gun toplami, depo yolu, asamalar arasi sevk miktari, miktar bicimi",
-    "version":  "1.2.37",
-    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.37/eyta-v1.2.37.zip"
+    "releaseNotes":  "Guncelleme dongusu duzeltildi, sema uyarisi ayrildi, Uretim Emirleri MVVM",
+    "version":  "1.2.38",
+    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.38/eyta-v1.2.38.zip"
 }
