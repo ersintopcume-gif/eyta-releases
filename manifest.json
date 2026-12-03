@@ -5,7 +5,7 @@
                   "EYTA.Personel.exe",
                   "KabinOlcuFormu.exe"
               ],
-    "releaseNotes":  "Proje kartinda yeni proje varsayilanlari: kat/kabin kapi yuksekligi 2000, genislik 900, kapi markasi LIFT-EL, kapi turu OTOMATIK, kabin rayi 89x62x16, karsi agirlik rayi 50x50x5. Guncellemeden kalan .old artiklari acilista siliniyor. Yayin artik yalniz DEGISEN exe\u0027yi gonderiyor.",
-    "version":  "1.2.40",
-    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.40/eyta-v1.2.40.zip"
+    "releaseNotes":  "Montor ekraninin butun komutlari olmustu (EKLE, DUZENLE, ASAMADAN CIKAR, PERFORMANS) - kabuga gomulu ekranda pencere atasi arayan baglar bosa dusuyordu; duzeltildi. Montorun adina tiklayinca iceri giriliyor: isleri, her isin paketi (malzeme ekleme ve sevk) ve performansi. Performans ekraninda projeye tiklayinca o isin paketi aciliyor - tamamlanmis isler dahil. Urun Agaci ekraninda Ana Urun ve Bilesen kutulari bos geliyordu, doldu. Siparis Girisi ekraninda YAZDIR dugmesi calismiyordu, calisiyor.",
+    "version":  "1.2.41",
+    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.41/eyta-v1.2.41.zip"
 }
