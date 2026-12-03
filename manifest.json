@@ -1,6 +1,11 @@
 {
     "releaseDate":  "2026-12-03",
-    "releaseNotes":  "Onay kaydinin adam-saati duzeldi (tur suzgeci kalkti). SGK eksik gun sayimi ekran ile CSV/cikti arasinda ayrisiyordu. Parca kartinda kaydetme dogrulamasi eklendi: bos ad ve okunamayan sayi artik alani silmiyor. BOM bilesen duzenleme metreyi kilograma cevirmiyor. Kalem Ekle aramasi Turkce karakter duyarsiz. Faz 5: 6 ekran daha MVVM.",
-    "version":  "1.2.39",
-    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.39/eyta-v1.2.39.zip"
+    "files":  [
+                  "EYTA.UretimPlanlama.exe",
+                  "EYTA.Personel.exe",
+                  "KabinOlcuFormu.exe"
+              ],
+    "releaseNotes":  "Proje kartinda yeni proje varsayilanlari: kat/kabin kapi yuksekligi 2000, genislik 900, kapi markasi LIFT-EL, kapi turu OTOMATIK, kabin rayi 89x62x16, karsi agirlik rayi 50x50x5. Guncellemeden kalan .old artiklari acilista siliniyor. Yayin artik yalniz DEGISEN exe\u0027yi gonderiyor.",
+    "version":  "1.2.40",
+    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.40/eyta-v1.2.40.zip"
 }
