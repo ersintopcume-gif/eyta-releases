@@ -1,11 +1,11 @@
 {
-    "releaseDate":  "2026-12-04",
+    "releaseDate":  "2026-12-17",
     "files":  [
                   "EYTA.UretimPlanlama.exe",
                   "EYTA.Personel.exe",
                   "KabinOlcuFormu.exe"
               ],
-    "releaseNotes":  "Ayni stok kodu artik iki karta verilemiyor: benzersizlik kisiti veritabanina kondu (buyuk/kucuk harf, bosluk, tire ve nokta farki gozetmeden). Canlida ucu birden iki ayri karta dusmus olan KNS-SYH-003, KNS-SYH-004 ve SAP-GLV-002 tekillestirildi; hicbiri kullanilmamis kartlardi. Puantajda ONAYI KALDIR dusunce ekran artik yanlislikla \u0027kaldirildi\u0027 demiyor, onayin hala durdugunu soyluyor. Cikis yaparken cevrimici isareti silinemezse bu da artik gorunur oluyor.",
-    "version":  "1.2.42",
-    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.42/eyta-v1.2.42.zip"
+    "releaseNotes":  "Saha ekibi saatleri: brut saat, cumartesi 4,5, pazarda yalniz mesai. Mobil-masaustu-API ayni saati yaziyor. Puantaj saat uyarilari ve fazla calisma sutunu kalkti. Sevk iadesi cikandan fazlasini veremiyor. Iptal edilmis hareket mutabakatta sayiliyor.",
+    "version":  "1.2.43",
+    "downloadUrl":  "https://github.com/ersintopcume-gif/eyta-releases/releases/download/v1.2.43/eyta-v1.2.43.zip"
 }
